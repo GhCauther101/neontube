@@ -1,0 +1,8 @@
+**/.vnv
+**/__pycache__
+**/downloads
+.env*
+*.jks
+**/android/key.properties
+**/google-services.json
+**/GoogleService-Info.plist
